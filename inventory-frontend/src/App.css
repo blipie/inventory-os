@@ -1,0 +1,102 @@
+/* src/App.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary: #2563eb;       /* Royal Blue */
+  --bg-color: #f1f5f9;      /* Light Slate Background */
+  --card-bg: #ffffff;       /* Pure White */
+  --text-main: #1e293b;     /* Dark Slate */
+  --text-muted: #64748b;    /* Grey */
+  --border-color: #e2e8f0;  /* Light Border */
+  --danger: #ef4444;
+  --success: #10b981;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color) !important; /* Force Light BG */
+  color: var(--text-main);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* --- LAYOUT UTILITIES --- */
+
+/* 1. Login Page: Flexbox Centering */
+.layout-centered {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* 2. Dashboard: Standard Block Layout */
+.layout-dashboard {
+  max-width: 1200px;
+  margin: 0 auto; /* Horizontal Center */
+  padding: 40px 20px;
+}
+
+/* --- COMPONENT STYLES --- */
+
+.card {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--border-color);
+  margin-bottom: 24px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 20px;
+}
+
+.dashboard-header h1 { margin: 0; font-size: 24px; }
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+}
+.btn-primary { background: var(--primary); color: white; }
+.btn-danger { background: white; border: 1px solid var(--danger); color: var(--danger); }
+.btn-success { background: var(--success); color: white; }
+
+/* Inputs */
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background: #f8fafc;
+}
+input:focus { outline: 2px solid var(--primary); background: white; }
+
+/* Tables */
+.data-table { width: 100%; border-collapse: collapse; }
+.data-table th { text-align: left; padding: 12px; background: #f8fafc; color: var(--text-muted); font-size: 12px; text-transform: uppercase; }
+.data-table td { padding: 14px 12px; border-bottom: 1px solid var(--border-color); }
+
+/* Tabs */
+.nav-tabs { display: flex; gap: 10px; margin-bottom: 20px; }
+.nav-button { padding: 8px 16px; background: white; border: 1px solid var(--border-color); border-radius: 6px; cursor: pointer; color: var(--text-muted); }
+.nav-button.active { background: var(--primary); color: white; border-color: var(--primary); }
